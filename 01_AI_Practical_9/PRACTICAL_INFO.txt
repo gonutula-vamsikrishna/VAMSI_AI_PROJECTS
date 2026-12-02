@@ -1,0 +1,3 @@
+Title: AI Practical 9 – Search Algorithm Demonstration
+Aim: Demonstrates uninformed and informed search on a small graph.
+Entry file: main.py
