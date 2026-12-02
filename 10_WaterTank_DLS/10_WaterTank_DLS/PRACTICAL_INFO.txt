@@ -1,0 +1,3 @@
+Title: WaterTank DLS – Decision Logic Simulation
+Aim: A simulated tank controller that chooses fill, stop, or alert actions from a level reading.
+Entry file: main.py

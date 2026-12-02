@@ -1,0 +1,3 @@
+Title: AI Game Arena – Computer Guessing Game
+Aim: A small game where the computer uses binary-search-style questions to identify a number.
+Entry file: main.py

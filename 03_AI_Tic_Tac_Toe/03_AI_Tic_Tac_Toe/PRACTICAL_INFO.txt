@@ -1,0 +1,3 @@
+Title: AI Tic Tac Toe – Minimax
+Aim: Play Tic Tac Toe against a simple AI that uses the minimax decision algorithm.
+Entry file: main.py

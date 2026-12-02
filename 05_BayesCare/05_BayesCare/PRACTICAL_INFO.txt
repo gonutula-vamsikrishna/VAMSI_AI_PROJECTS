@@ -1,0 +1,3 @@
+Title: BayesCare – Naive Bayes Learning Demo
+Aim: An educational Naive Bayes example using a tiny synthetic dataset; not a medical tool.
+Entry file: main.py

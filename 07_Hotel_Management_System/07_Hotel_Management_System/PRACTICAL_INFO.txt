@@ -1,0 +1,3 @@
+Title: Hotel Management System – CLI
+Aim: A simple room booking and checkout simulation stored in memory.
+Entry file: main.py

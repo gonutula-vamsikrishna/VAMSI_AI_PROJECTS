@@ -1,0 +1,3 @@
+Title: A* Visual Lab – Grid Pathfinding
+Aim: Finds a shortest path through a grid using A* and Manhattan distance.
+Entry file: main.py

@@ -1,0 +1,3 @@
+Title: SmartFarm AI – Irrigation Recommendation
+Aim: A rule-based simulation that recommends irrigation from soil moisture and weather inputs.
+Entry file: main.py

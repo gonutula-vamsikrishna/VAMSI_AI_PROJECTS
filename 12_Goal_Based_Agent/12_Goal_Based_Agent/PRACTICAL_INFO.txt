@@ -1,0 +1,3 @@
+Title: Goal Based Agent – Grid World
+Aim: A simple agent plans moves to reach a goal while avoiding blocked cells.
+Entry file: main.py

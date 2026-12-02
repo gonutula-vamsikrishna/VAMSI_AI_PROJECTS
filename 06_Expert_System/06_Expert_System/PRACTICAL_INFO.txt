@@ -1,0 +1,3 @@
+Title: Expert System – Course Recommendation
+Aim: Uses transparent if-then rules to suggest a beginner learning path.
+Entry file: main.py

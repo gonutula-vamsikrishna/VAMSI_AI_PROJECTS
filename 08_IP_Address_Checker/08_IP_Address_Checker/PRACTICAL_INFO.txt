@@ -1,0 +1,3 @@
+Title: IP Address Checker – Validation and Classification
+Aim: Validates an IP address and displays its address version and basic category; does not scan networks.
+Entry file: main.py

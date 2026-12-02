@@ -1,0 +1,3 @@
+Title: BFS Flask – Web Path Finder
+Aim: A tiny Flask website that runs breadth-first search on a fixed sample graph.
+Entry file: app.py
